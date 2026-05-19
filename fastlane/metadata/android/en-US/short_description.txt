@@ -1,0 +1,1 @@
+A beautiful, privacy-focused clock & alarm app crafted with Material Design 3.

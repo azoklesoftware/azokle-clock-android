@@ -1,0 +1,10 @@
+Azokle Clock is the quintessential time management app for your Android device, designed with a focus on simplicity, privacy, and stunning aesthetics.
+
+<b>Features that matter:</b>
+• <b>Material You Design:</b> A gorgeous, modern interface that dynamically adapts to your system theme and wallpaper.
+• <b>Total Privacy:</b> 100% privacy-focused with absolutely no tracking, zero ads, and no unnecessary permissions required.
+• <b>Comprehensive Timekeeping:</b> Create, modify, and schedule alarms with ease. Includes an integrated timer, precise stopwatch, and a world clock.
+• <b>Beautiful Widgets:</b> Personalize your home screen with a variety of modern, Material You themed clock widgets (Digital, Analog, and Vertical).
+• <b>Lightweight & Fast:</b> Built purely on the Android base and Material Design libraries without bloatware, ensuring a fast, battery-friendly experience.
+
+Developed by Azokle Software. Time management, beautifully executed.
